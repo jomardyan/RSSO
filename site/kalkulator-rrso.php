@@ -9,7 +9,7 @@
     <link rel="canonical" href="https://kredyt.lolisoft.eu/kalkulator-rrso.php">
     <link rel="alternate" hreflang="pl" href="https://kredyt.lolisoft.eu/kalkulator-rrso.php">
     <link rel="alternate" hreflang="x-default" href="https://kredyt.lolisoft.eu/kalkulator-rrso.php">
-    <meta name="theme-color" content="#142b45">
+    <meta name="theme-color" content="#ffffff">
     <meta name="author" content="LoliSoft">
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -360,20 +360,14 @@
             * { transition: none !important; }
         }
     </style>
+    <link rel="stylesheet" href="/lolisoft/site.css">
 </head>
 <body>
     <a class="skip-link" href="#kalkulator">Przejdź do kalkulatora</a>
 
     <header class="site-header">
         <nav class="container nav" aria-label="Główna nawigacja">
-            <a class="brand" href="/" aria-label="kredyt.lolisoft.eu – strona główna">
-                <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
-                    <rect width="32" height="32" rx="8" fill="#142b45"/>
-                    <path d="M9 22 L14 15 L18 18 L23 10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                    <circle cx="23" cy="10" r="2.2" fill="#83d6c1"/>
-                </svg>
-                <span>kredyt.lolisoft.eu</span>
-            </a>
+            <a class="brand" href="/" aria-label="kredyt.lolisoft.eu – strona główna"><span class="logo-mark">K<span>.</span></span><span>kredyt<span class="logo-muted">.lolisoft.eu</span></span></a>
             <ul class="nav-links">
                 <li><a href="/">Start</a></li>
                 <li><a href="/tematy.php">Tematy</a></li>

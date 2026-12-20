@@ -35,11 +35,12 @@ function page_header(string $title, string $description, string $path, string $a
   <meta property="og:description" content="<?= e($description) ?>">
   <meta property="og:url" content="<?= e($canonical) ?>">
   <meta property="og:image" content="<?= SITE_URL ?>/og-image.png">
-  <meta name="theme-color" content="#142b45">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/lolisoft/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
