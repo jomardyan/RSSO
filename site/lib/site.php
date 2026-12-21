@@ -41,6 +41,7 @@ function page_header(string $title, string $description, string $path, string $a
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/lolisoft/site.css">
+  <script defer src="/ga4/analytics.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -66,7 +67,7 @@ function page_footer(): void
   <div class="container footer-grid">
     <div><a class="logo footer-logo" href="/">K<span>.</span> <span>kredyt.lolisoft.eu</span></a><p>Praktyczne wyjaśnienia finansów dla osób prywatnych i zespołów zawodowych w Polsce.</p></div>
     <div><h2>Odkrywaj</h2><a href="/tematy.php">Wszystkie tematy</a><a href="/narzedzia.php">Kalkulatory</a><a href="/slownik.php">Słownik pojęć</a></div>
-    <div><h2>Serwis</h2><a href="/zrodla.php">Źródła i aktualność</a><a href="/o-serwisie.php">O serwisie</a><a href="https://github.com/jomardyan/RSSO" rel="noopener noreferrer">Kod źródłowy ↗</a></div>
+    <div><h2>Serwis</h2><a href="/zrodla.php">Źródła i aktualność</a><a href="/o-serwisie.php">O serwisie</a><a href="/o-serwisie.php#prywatnosc">Prywatność</a><a href="https://github.com/jomardyan/RSSO" rel="noopener noreferrer">Kod źródłowy ↗</a></div>
   </div>
   <div class="container footer-bottom"><span>© <?= date('Y') ?> LoliSoft</span><span>Materiały edukacyjne · Stan źródeł: <?= e(REVIEW_DATE) ?></span></div>
 </footer>

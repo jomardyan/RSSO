@@ -361,6 +361,7 @@
         }
     </style>
     <link rel="stylesheet" href="/lolisoft/site.css">
+    <script defer src="/ga4/analytics.js"></script>
 </head>
 <body>
     <a class="skip-link" href="#kalkulator">Przejdź do kalkulatora</a>
@@ -464,7 +465,7 @@
                             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
                         </div>
                         <h3>Prywatnie</h3>
-                        <p>Bez rejestracji, plików cookie i śledzenia. Wpisane kwoty nie są nigdzie wysyłane.</p>
+                        <p>Obliczenia odbywają się w przeglądarce. Wpisane kwoty pozostają na Twoim urządzeniu.</p>
                     </div>
                     <div class="feature">
                         <div class="feature-icon" aria-hidden="true">
@@ -964,8 +965,9 @@
                         <summary>Czy kalkulator zapisuje wprowadzone dane?</summary>
                         <div class="faq-answer">
                             <p>
-                                Nie. Wszystkie obliczenia wykonuje Twoja przeglądarka. Strona nie wysyła wpisanych kwot na serwer
-                                i nie używa plików cookie ani narzędzi śledzących.
+                                Nie. Wszystkie obliczenia wykonuje Twoja przeglądarka. Wpisane kwoty i wyniki pozostają na Twoim urządzeniu.
+                                Przed podjęciem decyzji Google Analytics 4 zlicza odsłony bez analitycznych plików cookie. Te pliki włączamy tylko za Twoją zgodą.
+                                <a href="/o-serwisie.php#prywatnosc">Jak zmienić zgodę?</a>
                             </p>
                         </div>
                     </details>
@@ -988,7 +990,7 @@
             <div>
                 <p><strong>kredyt.lolisoft.eu</strong> – kalkulator RRSO i limitów kosztów kredytu</p>
                 <p>Dane prawne wg stanu na <span data-legal="asOf">23 września 2026 r.</span> Nie stanowi porady prawnej.</p>
-                <p><a href="/">Strona główna</a> · <a href="/tematy.php">Przewodniki</a> · <a href="/zrodla.php">Źródła</a></p>
+                <p><a href="/">Strona główna</a> · <a href="/tematy.php">Przewodniki</a> · <a href="/zrodla.php">Źródła</a> · <a href="/o-serwisie.php#prywatnosc">Prywatność</a></p>
             </div>
             <div>
                 <p>© 2026 LoliSoft</p>

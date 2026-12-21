@@ -31,4 +31,18 @@ foreach (['1 000,00', '30 000', '3 400'] as $amount) {
         throw new RuntimeException("Unexpected calculator result, expected $amount");
     }
 }
-echo "All three calculator forms passed.\n";
+// The RRSO calculator has its own HTML shell. Check both document types.
+$rrso = (string)file_get_contents(__DIR__ . '/../site/kalkulator-rrso.php');
+foreach ([$html, $rrso] as $document) {
+    if (substr_count($document, 'src="/ga4/analytics.js"') !== 1
+        || str_contains($document, 'googletagmanager.com')
+        || !str_contains($document, '/o-serwisie.php#prywatnosc')) {
+        throw new RuntimeException('Each page must load one local consent script and link to privacy information');
+    }
+}
+foreach (['analytics.js', 'consent.css', 'frame.js', 'frame.html', '.htaccess'] as $file) {
+    if (!is_file(__DIR__ . '/../site/ga4/' . $file)) {
+        throw new RuntimeException('Missing analytics asset ' . $file);
+    }
+}
+echo "All three calculator forms and both consent entry points passed.\n";
